@@ -1,1 +1,5 @@
-function(){...}
+const salidos=()=>{
+
+    console.log('listo')
+
+}
