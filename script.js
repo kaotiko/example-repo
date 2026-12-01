@@ -1,4 +1,4 @@
-const salidos=()=>{
+const saludos=()=>{
 
     console.log('listo')
 
